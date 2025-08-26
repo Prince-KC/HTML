@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>design</title>
+	<style type="text/css">
+		*{
+			margin: 0;
+			padding: 0px;
+			font-family: sans-serif;
+		}
+		.banner{
+			height: 100vh;
+			background-image: linear-gradient(rgba(0,43,39,0.70),rgba(0,0,0,0.70)),url(l1.jpg);
+			background-size: cover;
+		}
+		.navbar{
+			width: 85%;
+			margin: auto;
+			padding: 35px 0;
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+		}
+		.logo{
+			width: 180px;
+			cursor: pointer;
+		}
+		.navbar ul li{
+			list-style: none;
+			display: inline-block;
+			margin: 0 20px;
+			position: relative;
+			
+
+		}
+		.navbar ul li a {
+			text-decoration: none;
+			color: whitesmoke;
+			text-transform: uppercase;
+		}
+		.navbar ul li::after{
+			content: '';
+			height:3px;
+			background: #009688;
+			width: 0;
+			position: absolute;
+			left: 0;
+			bottom: -10px;
+			transition: 0.5s;
+		}
+		.navbar ul li:hover::after{
+			width: 100%;
+		}
+		.content {
+			text-align: center;
+			color: white;
+			padding: 100px 0;
+		}
+		.content h1{
+			font-size: 50px;
+		}
+		.content p{
+			margin: 20px;
+			font-weight: 100;
+			line-height: 25px;
+		}
+		button{
+			height: 40px;
+			width: 200px;
+			background: transparent;
+			color: whitesmoke;
+			border-radius: 25px;
+			padding: 0  auto;
+			border-color: #009688 ;
+			cursor: pointer;
+			transition: 0.5s;
+		}
+		button:hover{
+			border:none;
+			box-shadow: 2px 2px 20px black;
+			background: #009688;
+		}
+		button:active{
+			opacity: 0.5;
+		}
+	</style>
+</head>
+<body>
+	<div class="banner">
+		<div class="navbar">
+			<img src="l3.png" class="logo">
+	<ul>
+		<li><a href="#">Home</a></li>
+		<li><a href="#">Bedroom</a></li>
+		<li><a href="#">Dining</a></li>
+		<li><a href="#">Kitchen</a></li>
+		<li><a href="#">Backyard</a></li>
+	</ul>
+		</div>
+		<div class="content">
+			<h1>DESIGN YOUR HOUSE</h1>
+			<p>Discover how achievable it is to have the home you’ve always dreamed of.<br>Your new home is within reach. </p>
+		</div>
+		<div><center><b>
+			<button>Book A Consultion</button>
+			<button>Learn more</button></b>
+			</center>
+		</div>
+	</div>
+</body>
+</html>
